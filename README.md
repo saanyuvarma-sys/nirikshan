@@ -1,4 +1,4 @@
-# Nirikshan — Predictive SLA & Desk-Delay Monitor
+# 🚦 Nirikshan — Predictive SLA & Desk-Delay Monitor
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -23,3 +23,7 @@ Public service offices process high volumes of citizen requests (pensions, certi
 ## Usage
 
 Open `index.html` in any modern web browser.
+
+<p align="center">
+  <img src="https://media.giphy.com/media/10zxDv7Hv5RF9C/giphy.gif" width="260" alt="nirikshan preview" />
+</p>
