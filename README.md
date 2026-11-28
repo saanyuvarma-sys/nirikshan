@@ -1,10 +1,10 @@
-# 🚦 Nirikshan — The Desk Light That Catches Delays Before They Happen ✨🌸
+# 🚦 Nirikshan — The Desk Light That Catches Delays Before They Happen ✨🌿
 
-![HTML5](https://img.shields.io/badge/HTML5-FB7185?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-C084FC?style=for-the-badge&logo=css3&logoColor=white)
-![Civic Tech](https://img.shields.io/badge/Civic%20Tech-Nirikshan-F472B6?style=for-the-badge)
+![HTML5](https://img.shields.io/badge/HTML5-2563EB?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-0EA5E9?style=for-the-badge&logo=css3&logoColor=white)
+![Civic Tech](https://img.shields.io/badge/Civic%20Tech-Nirikshan-0284C7?style=for-the-badge)
 
-> *"No more 'come back next week'—Nirikshan spots the stuck desk before the deadline even passes!"* 💡💖
+> *"No more 'come back next week'—Nirikshan spots the stuck desk before the deadline even passes!"* 💡✨
 
 <p align="center">
   <img src="https://media.giphy.com/media/WRRL1EKo9rNe12S4zh/giphy.gif" width="260" alt="Nirikshan meme" />
@@ -12,11 +12,11 @@
 
 ---
 
-## 🌸 About This Project
+## 🌿 About This Project
 
 **Nirikshan** is an interactive civic-tech web dashboard (`index.html`) designed to bring clarity and speed to public service workflows (pensions, certificates, approvals). Inspired by a smart **desk light**, it highlights which desk or stage is slowing down and flags SLA risks *before* citizens are left waiting. ✨
 
-## 💖 Highlights
+## ✨ Highlights
 
 - 🚦 **Early-Warning SLA Indicators** — Catches potential delays ahead of deadlines.
 - 🏢 **Desk-Level Visibility** — Shows exactly which stage needs attention.
@@ -29,4 +29,4 @@
 
 ## ▶️ Preview Locally
 
-Open `index.html` in any modern browser! 🌸
+Open `index.html` in any modern browser! 🌿
