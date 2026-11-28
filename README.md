@@ -1,7 +1,7 @@
-# 🚦 Nirikshan — Predictive SLA & Desk-Delay Monitor
+# 🚦 Nirikshan — Predictive SLA & Desk-Delay Monitor 🔭
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 An interactive civic-tech web prototype for monitoring Service Level Agreement (SLA) timelines and identifying desk-level bottlenecks in public service workflows before deadlines are breached.
 
@@ -24,6 +24,8 @@ Public service offices process high volumes of citizen requests (pensions, certi
 
 Open `index.html` in any modern web browser.
 
+---
+
 <p align="center">
-  <img src="https://media.giphy.com/media/10zxDv7Hv5RF9C/giphy.gif" width="220" alt="nirikshan preview" />
+  <img src="https://media.giphy.com/media/10zxDv7Hv5RF9C/giphy.gif" width="240" alt="nirikshan preview" />
 </p>
