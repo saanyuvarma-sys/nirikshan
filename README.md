@@ -1,34 +1,32 @@
-# 🚦 Nirikshan — The Desk Light That Catches Delays Before They Happen
+# 🚦 Nirikshan — The Desk Light That Catches Delays Before They Happen ✨🌸
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Civic Tech](https://img.shields.io/badge/Domain-Civic%20Tech%20%26%20AI-B3282D?style=for-the-badge)
+![HTML5](https://img.shields.io/badge/HTML5-FB7185?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-C084FC?style=for-the-badge&logo=css3&logoColor=white)
+![Civic Tech](https://img.shields.io/badge/Civic%20Tech-Nirikshan-F472B6?style=for-the-badge)
 
-> *"Waiting for a government file approval without Nirikshan vs. with Nirikshan catching the bottleneck early:"* 💡🚦
+> *"No more 'come back next week'—Nirikshan spots the stuck desk before the deadline even passes!"* 💡💖
 
 <p align="center">
-  <img src="https://api.memegen.link/images/rollsafe/SLA_cannot_be_breached/If_Nirikshan_catches_the_delay_first.png" width="320" alt="Connecting the dots meme" />
+  <img src="https://api.memegen.link/images/rollsafe/Files_cant_get_stuck_for_months/If_Nirikshan_catches_the_delay_early.png" width="380" alt="Nirikshan meme" />
 </p>
 
 ---
 
-## 🚀 Detailed Project Overview
+## 🌸 About This Project
 
-Government offices process thousands of citizen service requests daily—pensions, certificates, and approvals—each bound by a strict Service Level Agreement (SLA). Traditionally, delays are only discovered **after** the deadline has already passed, leaving supervisors blind to which desk is stuck and citizens with zero visibility.
+**Nirikshan** is an interactive civic-tech web dashboard (`index.html`) designed to bring clarity and speed to public service workflows (pensions, certificates, approvals). Inspired by a smart **desk light**, it highlights which desk or stage is slowing down and flags SLA risks *before* citizens are left waiting. ✨
 
-**Nirikshan** solves this with an interactive web dashboard (`index.html`) inspired by an early-warning **desk light**—highlighting at-risk stages, surfacing desk-level bottlenecks, and giving teams proactive visibility before an SLA breach happens.
+## 💖 Highlights
 
-## ✨ Key Highlights
+- 🚦 **Early-Warning SLA Indicators** — Catches potential delays ahead of deadlines.
+- 🏢 **Desk-Level Visibility** — Shows exactly which stage needs attention.
+- 🎨 **Thoughtful UI** — Crafted with custom typography (`Baloo 2`, `Mukta`, `IBM Plex Mono`) in `index.html`.
 
-- 🚦 **Early-Warning SLA Monitoring** — Flags requests trending toward delay before deadlines expire.
-- 🏢 **Desk-Level Bottleneck Visibility** — Pinpoints the exact desk or workflow stage causing hold-ups.
-- 🎨 **Clean Civic-Tech UI** — Custom typography (`Baloo 2`, `Mukta`, `IBM Plex Mono`) and responsive layout in `index.html`.
+## 📁 Files Inside
 
-## 📁 Repository Contents
-
-- `index.html` — Complete interactive Nirikshan web interface
-- `Nirikshaa` — Project prototype file
+- `index.html` — Interactive Nirikshan web interface
+- `Nirikshaa` — Prototype file
 
 ## ▶️ Preview Locally
 
-Open `index.html` directly in any modern web browser! 🌐
+Open `index.html` in any modern browser! 🌸
