@@ -7,7 +7,7 @@
 > *"Waiting for a government file approval without Nirikshan vs. with Nirikshan catching the bottleneck early:"* 💡🚦
 
 <p align="center">
-  <img src="https://media.giphy.com/media/l0IylOPCNkiqOgMyA/giphy.gif" width="320" alt="Connecting the dots meme" />
+  <img src="https://api.memegen.link/images/rollsafe/SLA_cannot_be_breached/If_Nirikshan_catches_the_delay_first.png" width="320" alt="Connecting the dots meme" />
 </p>
 
 ---
