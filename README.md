@@ -1,24 +1,34 @@
 # 🚦 Nirikshan — The Desk Light That Catches Delays Before They Happen
 
-**An interactive civic-tech web prototype for monitoring government service SLA deadlines and spotting desk-level bottlenecks early.**
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Civic Tech](https://img.shields.io/badge/Domain-Civic%20Tech%20%26%20AI-B3282D?style=for-the-badge)
+
+> *"Waiting for a government file approval without Nirikshan vs. with Nirikshan catching the bottleneck early:"* 💡🚦
+
+<p align="center">
+  <img src="https://media.giphy.com/media/l0IylOPCNkiqOgMyA/giphy.gif" width="320" alt="Connecting the dots meme" />
+</p>
 
 ---
 
-## 🚀 Overview
+## 🚀 Detailed Project Overview
 
-Government offices handle thousands of citizen service requests—pensions, certificates, and approvals—each governed by a Service Level Agreement (SLA). **Nirikshan** provides an interactive dashboard (`index.html`) that visualizes desk-level stage timings and flags potential delays before SLA breaches occur.
+Government offices process thousands of citizen service requests daily—pensions, certificates, and approvals—each bound by a strict Service Level Agreement (SLA). Traditionally, delays are only discovered **after** the deadline has already passed, leaving supervisors blind to which desk is stuck and citizens with zero visibility.
 
-## ✨ Highlights
+**Nirikshan** solves this with an interactive web dashboard (`index.html`) inspired by an early-warning **desk light**—highlighting at-risk stages, surfacing desk-level bottlenecks, and giving teams proactive visibility before an SLA breach happens.
 
-- 📊 **SLA & Desk Delay Visibility** — Highlights which desk or stage is holding up a request
-- 💡 **Early Warning Concept** — Designed to catch bottlenecks before deadlines are missed
-- 🌐 **Interactive Web Prototype** — Built with HTML, CSS, and JavaScript (`index.html`)
+## ✨ Key Highlights
+
+- 🚦 **Early-Warning SLA Monitoring** — Flags requests trending toward delay before deadlines expire.
+- 🏢 **Desk-Level Bottleneck Visibility** — Pinpoints the exact desk or workflow stage causing hold-ups.
+- 🎨 **Clean Civic-Tech UI** — Custom typography (`Baloo 2`, `Mukta`, `IBM Plex Mono`) and responsive layout in `index.html`.
 
 ## 📁 Repository Contents
 
-- `index.html` — Interactive Nirikshan web interface
+- `index.html` — Complete interactive Nirikshan web interface
 - `Nirikshaa` — Project prototype file
 
 ## ▶️ Preview Locally
 
-Open `index.html` directly in any modern web browser.
+Open `index.html` directly in any modern web browser! 🌐
