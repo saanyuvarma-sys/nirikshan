@@ -7,7 +7,7 @@
 > *"No more 'come back next week'—Nirikshan spots the stuck desk before the deadline even passes!"* 💡💖
 
 <p align="center">
-  <img src="https://media.giphy.com/media/7xYX78HvC5d3PCuIry/giphy.gif" width="260" alt="Nirikshan meme" />
+  <img src="https://api.memegen.link/images/rollsafe/Files_cant_get_stuck_for_months/If_Nirikshan_catches_the_delay_early.png" width="260" alt="Nirikshan meme" />
 </p>
 
 ---
